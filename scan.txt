@@ -26,7 +26,7 @@ MAC Address: C4:C6:E6:C1:59:F5 (Unknown)
 Too many fingerprints match this host to give specific OS details
 Network Distance: 1 hop
 
-Nmap scan report for OPPO-Reno13-5G (192.168.1.22)
+Nmap scan report for  (192.168.1.22)
 Host is up (0.023s latency).
 All 1000 scanned ports on OPPO-Reno13-5G (192.168.1.10) are in ignored states.
 Not shown: 1000 closed tcp ports (reset)
