@@ -57,5 +57,5 @@ timeout 30s tshark -i eth0 -w ~/nmap_capture.pcap
 
 | IP Address    | Open Ports | Services         | Risk / Notes                              |
 |---------------|------------|-----------------|------------------------------------------|
-| 192.168.1.12  | 53         | dnsmasq 2.51    | DNS service open on phone; minimal risk for internal network, but avoid exposing externally |
-| 192.168.1.56 | 22         | OpenSSH 10.0p2  | SSH open on Linux host; ensure strong passwords or key-based authentication |
+| 192.168.1.20  | 53         | dnsmasq 2.51    | DNS service open on phone; minimal risk for internal network, but avoid exposing externally |
+| 192.168.1.28 | 22         | OpenSSH 10.0p2  | SSH open on Linux host; ensure strong passwords or key-based authentication |
