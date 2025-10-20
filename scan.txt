@@ -1,0 +1,51 @@
+# Nmap 7.94SVN scan initiated Mon Oct 20 19:53:07 2025 as: nmap -sS -sV -O --script=banner -oN scan_results_verbose.txt 192.168.1.0/24
+Nmap scan report for 192.168.1.1
+Host is up (0.0017s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT    STATE    SERVICE  VERSION
+22/tcp  filtered ssh
+23/tcp  filtered telnet
+53/tcp  open     domain   dnsmasq 2.84rc2
+80/tcp  open     http     mini_httpd 1.30 26Oct2018
+443/tcp open     ssl/http mini_httpd 1.30 26Oct2018
+MAC Address: 6C:4F:89:8D:92:40 (Unknown)
+Device type: general purpose
+Running: Linux 4.X|5.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5
+OS details: Linux 4.15 - 5.8
+Network Distance: 1 hop
+
+Nmap scan report for 192.168.1.20
+Host is up (0.00077s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT    STATE    SERVICE      VERSION
+135/tcp filtered msrpc
+139/tcp filtered netbios-ssn
+445/tcp filtered microsoft-ds
+MAC Address: C4:C6:E6:C1:59:F5 (Unknown)
+Too many fingerprints match this host to give specific OS details
+Network Distance: 1 hop
+
+Nmap scan report for OPPO-Reno13-5G (192.168.1.22)
+Host is up (0.023s latency).
+All 1000 scanned ports on OPPO-Reno13-5G (192.168.1.10) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: A6:40:C4:64:13:BC (Unknown)
+Too many fingerprints match this host to give specific OS details
+Network Distance: 1 hop
+
+Nmap scan report for 192.168.1.28
+Host is up (0.000056s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT     STATE SERVICE       VERSION
+80/tcp   open  http          Apache httpd 2.4.62 ((Debian))
+|_http-server-header: Apache/2.4.62 (Debian)
+3389/tcp open  ms-wbt-server xrdp
+Device type: general purpose
+Running: Linux 2.6.X
+OS CPE: cpe:/o:linux:linux_kernel:2.6.32
+OS details: Linux 2.6.32
+Network Distance: 0 hops
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Oct 20 19:54:12 2025 -- 256 IP addresses (4 hosts up) scanned in 64.16 seconds
